@@ -1,0 +1,4 @@
+﻿  "AadClientId": "2b0d44cc-cc82-4450-82dd-d37d8cb9a180",
+  "AadSecret": "CYd8Q~wV..i6w920uy4W_BeFiq5HMo4OU5JKEbL8",
+  "AadTenantDomain": "MngEnvMCAP799800.onmicrosoft.com",
+  "AadTenantId": "dd2eee9e-9a17-4635-8dea-d1c994af2cac",
